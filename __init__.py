@@ -10,6 +10,7 @@ Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查�
 # Licensed under the MIT License.
 
 import sys
+import os
 import asyncio
 
 
@@ -47,6 +48,7 @@ import folder_paths
 from .backend.controller.conversation_api import *
 from .backend.controller.llm_api import *
 from .backend.controller.expert_api import *
+from .backend.controller.claude_api import *
 
 WEB_DIRECTORY = "entry"
 NODE_CLASS_MAPPINGS = {}
